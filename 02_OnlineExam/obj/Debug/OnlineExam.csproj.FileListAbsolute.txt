@@ -1,0 +1,7 @@
+C:\Users\DELL\Desktop\.net prg\02_OnlineExam\bin\OnlineExam.dll.config
+C:\Users\DELL\Desktop\.net prg\02_OnlineExam\bin\OnlineExam.dll
+C:\Users\DELL\Desktop\.net prg\02_OnlineExam\bin\OnlineExam.pdb
+C:\Users\DELL\Desktop\.net prg\02_OnlineExam\obj\Debug\OnlineExam.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\.net prg\02_OnlineExam\obj\Debug\OnlineExam.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\.net prg\02_OnlineExam\obj\Debug\OnlineExam.dll
+C:\Users\DELL\Desktop\.net prg\02_OnlineExam\obj\Debug\OnlineExam.pdb

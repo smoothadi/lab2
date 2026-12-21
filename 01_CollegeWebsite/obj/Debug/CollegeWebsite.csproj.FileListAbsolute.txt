@@ -1,0 +1,7 @@
+C:\Users\DELL\Desktop\.net prg\01_CollegeWebsite\bin\CollegeWebsite.dll.config
+C:\Users\DELL\Desktop\.net prg\01_CollegeWebsite\bin\CollegeWebsite.dll
+C:\Users\DELL\Desktop\.net prg\01_CollegeWebsite\bin\CollegeWebsite.pdb
+C:\Users\DELL\Desktop\.net prg\01_CollegeWebsite\obj\Debug\CollegeWebsite.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\.net prg\01_CollegeWebsite\obj\Debug\CollegeWebsite.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\.net prg\01_CollegeWebsite\obj\Debug\CollegeWebsite.dll
+C:\Users\DELL\Desktop\.net prg\01_CollegeWebsite\obj\Debug\CollegeWebsite.pdb

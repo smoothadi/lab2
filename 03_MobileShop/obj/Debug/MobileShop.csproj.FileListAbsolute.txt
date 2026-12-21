@@ -1,0 +1,7 @@
+C:\Users\DELL\Desktop\.net prg\03_MobileShop\bin\MobileShop.dll.config
+C:\Users\DELL\Desktop\.net prg\03_MobileShop\bin\MobileShop.dll
+C:\Users\DELL\Desktop\.net prg\03_MobileShop\bin\MobileShop.pdb
+C:\Users\DELL\Desktop\.net prg\03_MobileShop\obj\Debug\MobileShop.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\.net prg\03_MobileShop\obj\Debug\MobileShop.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\.net prg\03_MobileShop\obj\Debug\MobileShop.dll
+C:\Users\DELL\Desktop\.net prg\03_MobileShop\obj\Debug\MobileShop.pdb
